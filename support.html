@@ -1,0 +1,159 @@
+<section id="support" class="support-section">
+  <div class="container">
+    <h2 class="support-title">Support Wildlife & Tourism</h2>
+    <p class="lead">Help protect wildlife and grow sustainable tourism — small actions add up. Below are practical ways people can help, with quick actions and forms.</p>
+
+    <div class="support-grid">
+          <article class="card">
+        <h3>Donate / Fundraise</h3>
+        <p>Support local conservancies, park fees, or community tourism projects. Even small regular donations help.</p>
+        <div class="card-actions">
+          <button class="btn primary" id="donateBtn" type="button">Donate (placeholder)</button>
+          <a class="btn ghost" href="#donate-info" id="learnDonate">How donations help</a>
+        </div>
+      </article>
+
+          <article class="card">
+        <h3>Volunteer Locally</h3>
+        <p>Join community cleanups, help with guided tours, or support conservation education.</p>
+        <form id="volunteerForm" class="mini-form" autocomplete="off">
+          <input name="name" type="text" placeholder="Your name" required />
+          <input name="email" type="email" placeholder="Email" required />
+          <select name="area" required>
+            <option value="">I can help with...</option>
+            <option value="guiding">Guiding & tourism</option>
+            <option value="cleanup">Cleanup & habitat</option>
+            <option value="education">Education & outreach</option>
+          </select>
+          <button class="btn" type="submit">Sign up</button>
+        </form>
+      </article>
+
+         <article class="card">
+        <h3>Report Poaching or Harm</h3>
+        <p>If you see illegal activity, report it. <strong>Do not approach</strong> — contact park rangers or police immediately.</p>
+        <form id="reportForm" class="mini-form">
+          <input name="reporter" type="text" placeholder="Your name (optional)" />
+          <input name="phone" type="tel" placeholder="Phone or contact (optional)" />
+          <textarea name="details" rows="3" placeholder="What you saw & where (date, time, location)"></textarea>
+          <button class="btn danger" type="submit">Send report</button>
+        </form>
+      </article>
+
+        <article class="card">
+        <h3>Eco-Friendly Tips</h3>
+        <ul class="tips-list">
+          <li>Choose community-run lodges and guides.</li>
+          <li>Keep distance from animals — avoid feeding or touching wildlife.</li>
+          <li>Use reusable water bottles and pick up litter.</li>
+          <li>Respect local customs and protected areas.</li>
+        </ul>
+        <div class="card-actions">
+          <button class="btn" id="copyTips">Copy tips</button>
+        </div>
+      </article>
+    </div>
+
+       <div class="support-bottom">
+      <div class="share">
+        <span>Share this support page:</span>
+        <button class="btn small" id="shareFacebook">Facebook</button>
+        <button class="btn small" id="shareTwitter">Twitter</button>
+        <button class="btn small" id="copyLinkBtn">Copy link</button>
+      </div>
+
+           <link rel="stylesheet" href="styles.css" />
+           <style>
+               :root{
+  --bg:#f8fbf8;
+  --card:#ffffff;
+  --accent:#1f8a5f;
+  --muted:#6b6b6b;
+  --danger:#c94444;
+  --shadow: 0 6px 20px rgba(18,24,28,0.06);
+  --radius: 12px;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+.support-section{ background:var(--bg); padding:40px 20px; }
+.container{ max-width:1100px; margin:0 auto; }
+
+.support-title{ font-size:1.9rem; margin:0 0 6px; }
+.lead{ color:var(--muted); margin:0 0 18px; }
+
+.support-grid{
+  display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap:18px;
+  margin-bottom:20px;
+}
+
+.card{
+  background:var(--card);
+  border-radius:var(--radius);
+  padding:18px;
+  box-shadow:var(--shadow);
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+}
+.card h3{ margin:0; font-size:1.05rem; }
+.card p{ margin:0; color:var(--muted); font-size:0.95rem; }
+
+.card-actions{ display:flex; gap:8px; margin-top:6px; flex-wrap:wrap; }
+
+.btn{
+  border:0; padding:8px 12px; border-radius:10px; cursor:pointer; background:#eee;
+  font-weight:600; font-size:0.9rem;
+}
+.btn.primary{ background:var(--accent); color: #fff; }
+.btn.ghost{ background:transparent; border:1px solid #ddd; }
+.btn.danger{ background:var(--danger); color:#fff; }
+.btn.small{ padding:6px 10px; font-size:0.85rem; }
+
+.mini-form input,
+.mini-form select,
+.mini-form textarea,
+.inline-form input{
+  width:100%; padding:8px 10px; border-radius:8px; border:1px solid #e6e6e6; font-size:0.95rem;
+  box-sizing:border-box;
+}
+.mini-form button{ width:100%; margin-top:6px; }
+
+.tips-list{ margin:0; padding-left:18px; color:var(--muted); }
+
+.support-bottom{ display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; margin-top:12px; }
+.share span{ margin-right:8px; color:var(--muted); }
+.inline-form{ display:flex; gap:8px; align-items:center; }
+.inline-form input{ width:260px; max-width:40vw; }
+
+.hidden{ display:none; }
+.sr-only{ position: absolute; left:-9999px; top:auto; width:1px; height:1px; overflow:hidden; }
+
+@media (max-width:540px){
+  .inline-form input{ width:160px; }
+  .support-title{ font-size:1.5rem; }
+}
+
+           </style>
+      <div class="subscribe">
+        <label for="subscribeEmail">Get updates:</label>
+        <form id="subscribeForm" class="inline-form" autocomplete="off">
+          <input id="subscribeEmail" type="email" placeholder="your@email.com" required />
+          <button class="btn" type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+
+    <div id="donate-info" class="hidden">
+      <h4>How donations help</h4>
+      <ul>
+        <li>Fund rangers and anti-poaching patrols.</li>
+        <li>Support community tourism projects and training.</li>
+        <li>Maintain trails, visitor centres and wildlife monitoring.</li>
+      </ul>
+    </div>
+
+    <div aria-live="polite" id="supportMessage" class="sr-only"></div>
+  </div>
+</section>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<section lang="en">
+    <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WILDLIFE</title>
+    <link rel="stylesheet" href="styles.css"/>
+        <section></section>
+    <h1>Wildlife</h1>
+    </head>
+</section>
+    <p>Wildlife refers to all animals, plants, and other living organisms that exist in nature without direct human control. This includes everything from large mammals like lions and elephants to tiny insects, birds, fish, and even wild plants.</p>
+<img src="pla.jpg">
+<img src="th.jpg">
+<img src="gdg.avif">
+<p>Wildlife in Kenya has always been one of the country’s greatest treasures. Long before modern towns and roads existed, Kenya’s landscapes—stretching from the vast savannahs of the Maasai Mara to the forests of Mount Kenya—were home to thousands of animal species. Communities such as the Maasai, Samburu, and Pokot lived side by side with wildlife, respecting the animals as part of their culture and environment. Elephants roamed freely across wide migration routes, and lions ruled the open plains without interruption.
+
+During the colonial period, the situation began to change. Hunting for sport and trade increased rapidly, leading to a decline in populations of big animals like rhinos, elephants, and lions. As more land was taken for farming and settlements, animals lost their traditional homes. The government later recognized the importance of protecting these species, and national parks and reserves were created—such as Nairobi National Park, Amboseli, Tsavo, and Maasai Mara. These areas became sanctuaries where animals could live without being hunted.
+
+After independence, Kenya became a global leader in wildlife conservation. Organizations such as the Kenya Wildlife Service (KWS), local communities, and international partners worked together to protect endangered species. Kenya banned hunting for trophies and made strong laws against poaching. Community conservancies were created in places like Laikipia and Samburu, allowing local people to benefit from wildlife through tourism, jobs, and conservation programs.
+
+However, the journey has not been easy. As the human population grew, more land was needed for farming, roads, and housing. This caused habitat loss and increased human–wildlife conflict, especially in areas where elephants crossed through farms. Climate change brought longer droughts, affecting water sources and pushing animals to move in search of food. Despite these challenges, rangers, scientists, and communities continue to work hard every day to protect these animals.
+
+Today, wildlife remains one of Kenya’s greatest symbols of pride and identity. Millions of visitors travel to Kenya each year to witness the Great Migration, see the “Big Five,” and experience the country’s rich natural beauty. Conservation efforts continue to evolve, with young people, schools, technology, and local communities all playing an important role. The story of wildlife in Kenya is still being written—one that balances protection, culture, and the hope of preserving these incredible species for future generations.</p>
+<link rel="stylesheet" href="styles.css" />
+   body{
+position: absolute;
+left: 18px;
+right: 18px;
+bottom: -10px;
+height: 22px;
+background: radial-gradient(circle at 50% 0%, rgba(255,209,102,0.12), transparent 40%);
+filter: blur(10px);
+pointer-events: none;
+}
+
+
+/* small subtitle inside the h2 using a span - optional */
+.wildlife .muted{
+display: inline-block;
+font-weight: 600;
+font-size: clamp(12px, 1.8vw, 14px);
+opacity: 0.95;
+margin-left: 10px;
+vertical-align: middle;
+color: rgba(255,255,255,0.9);
+font-weight: 600;
+letter-spacing: 0.6px;
+}
+
+
+/* for small screens give slightly less padding */
+@media (max-width:420px){
+.wildlife{ padding: 14px 16px; font-size: clamp(18px, 6vw, 28px);}
+.wildlife::before{ width:6px; }
+}
+
+
+/* ====== Accessibility: ensure good contrast when user prefers high contrast */
+@media (prefers-contrast: more){
+.wildlife{ box-shadow: none; border: 2px solid rgba(0,0,0,0.08); }
+}
+<body>
+<div class="container">
+
+
+<h2 class="wildlife">Wildlife <span class="muted">— Kenya's living heritage</span></h2>
+
+
+<p style="margin-top:8px; color:#234633; max-width:720px;">This styled heading fills its full body with color, rounded corners, an accent bar and interactive hover effects. It works well as a section header on a site about conservation, parks, or wildlife stories.</p>
+
+
+<h2 class="wildlife" style="--bg-start:#08476b; --bg-end:#07648a; --pad-vertical:10px; --pad-horizontal:18px; --radius:10px; font-size:20px; margin-top:20px;">Wildlife — compact variant</h2>
+
+
+</div>
+</body>
+</
